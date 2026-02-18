@@ -1,5 +1,5 @@
 public class Mathematics {
-    static void main() {
+   public static void main(String[] args) {
         //countingDigits of a given number
         int number = 4884;
         int counts = countingNumbers(number);
